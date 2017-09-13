@@ -11,4 +11,4 @@ In terms of visual, the game have the view of modern warfare style in order to f
 
 ***
 
-[[images/Battleships(1).jpg]]
+[[images/Battleship.jpg]]
